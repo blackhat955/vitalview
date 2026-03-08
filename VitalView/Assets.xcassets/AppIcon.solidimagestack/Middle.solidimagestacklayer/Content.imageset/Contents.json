@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "VitalView_Icon_Middle.png",
       "idiom" : "vision",
       "scale" : "2x"
     }
